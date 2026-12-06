@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "login": "pythosx",
+  "login": "PythosX",
   "seed": "#C49BE1",
   "seedFromAvatar": true,
   "scheme": "tonalSpot",
@@ -17,19 +17,21 @@
     "wave",
     "buttons"
   ],
-  "hidden": [
-    "about"
-  ],
+  "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "PythosX ",
+    "name": "",
     "subtitle": "I build interfaces and small useful tools.",
     "typing": true,
-    "avatarShape": "pill",
+    "avatarShape": "cookie12",
     "chips": [
       {
         "icon": "location_on",
-        "label": "India"
+        "label": "Earth"
+      },
+      {
+        "icon": "code",
+        "label": "TypeScript · Python"
       }
     ]
   },
@@ -43,6 +45,10 @@
       {
         "icon": "code",
         "label": "Mostly frontend"
+      },
+      {
+        "icon": "palette",
+        "label": "Into Material Design"
       }
     ]
   },
@@ -53,16 +59,16 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:html5",
-            "label": "HTML"
+            "icon": "brand:typescript",
+            "label": "TypeScript"
           },
           {
-            "icon": "brand:css",
-            "label": "CSS"
+            "icon": "brand:react",
+            "label": "React"
           },
           {
-            "icon": "brand:nodedotjs",
-            "label": "JavaScript "
+            "icon": "brand:python",
+            "label": "Python"
           }
         ]
       },
@@ -70,45 +76,26 @@
         "title": "Tools",
         "items": [
           {
-            "icon": "brand:github",
-            "label": "Github"
+            "icon": "brand:git",
+            "label": "Git"
           },
           {
-            "icon": "brand:supabase",
-            "label": "Supabase"
+            "icon": "brand:figma",
+            "label": "Figma"
           },
           {
-            "icon": "brand:claudecode",
-            "label": "Ai Tools"
-          },
-          {
-            "icon": "brand:vercel",
-            "label": "Vercel "
-          },
-          {
-            "icon": "brand:render",
-            "label": "Render"
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
           }
         ]
       }
     ]
   },
   "projects": {
-    "source": "manual",
-    "repos": [
-      "Git_Canvas",
-      "CommitCraft",
-      "Dev-Analyzer",
-      "Pythos_Studio",
-      "TemplateHub",
-      "VibeScan"
-    ],
-    "overrides": {
-      "Dev-Analyzer": {
-        "text": "Analyze Github Profile (Devloper) , Analyze Repo , Battle Devs "
-      }
-    },
-    "empty": "",
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
     "fork": "Fork"
   },
   "stats": {
@@ -120,7 +107,7 @@
     "calendar": "Last 21 days",
     "weekdays": "SMTWTFS",
     "languages": "Languages across my repositories",
-    "showLanguages": false
+    "showLanguages": true
   },
   "streak": {
     "title": "Streak",
@@ -132,15 +119,15 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/PythosX"
+        "url": "https://t.me/"
       },
       {
-        "icon": "brand:instagram",
-        "url": "https://instagram.com/PythosX"
+        "icon": "brand:discord",
+        "url": "https://discord.com/"
       },
       {
-        "icon": "brand:gmail",
-        "url": "mailto:contact.karanghorpade@gmail.com "
+        "icon": "brand:x",
+        "url": "https://x.com/"
       }
     ],
     "variant": "chip",
@@ -162,6 +149,5 @@
         "style": "tonal"
       }
     ]
-  },
-  "theme": "cyberTerminal"
+  }
 }
